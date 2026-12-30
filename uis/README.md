@@ -7,6 +7,13 @@ The two main projects stored here are:
 - **`website`** — the company's public-facing web presence.
 - **`backoffice`** — the internal admin application. This is the ideal place to develop multiple solutions within a single project: authentication, people management, operations management, internal communication, and other back-office capabilities.
 
+## TrackFlow paths
+
+- `uis/website`: planned location for TrackFlow's public website.
+- `uis/backoffice`: planned location for TrackFlow's internal application.
+
+At present, only this folder documentation exists; there is no application code at those paths. The documentation milestones do not require creating the apps.
+
 Organize `uis/` by **different concerns** — each subfolder covers a distinct area of the company (for example, public web vs internal operations) and includes its own technical and functional documentation.
 
 - **Main purpose**: to centralize in a single place all frontend applications that support the company's use cases.

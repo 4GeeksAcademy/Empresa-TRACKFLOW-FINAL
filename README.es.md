@@ -3,7 +3,7 @@
 [![4Geeks Academy](https://img.shields.io/badge/4Geeks-Academy-blue)](https://4geeksacademy.com)
 [![AI Engineering](https://img.shields.io/badge/track-AI%20Engineering-green)](https://4geeksacademy.com/es/programas-de-carrera/ingenieria-ia)
 
-_Plantilla base para proyectos transversales del Programa de Carrera en Ingeniería de IA — 4Geeks Academy._
+_Proyecto de TrackFlow para los hitos transversales del Programa de Ingeniería de IA — 4Geeks Academy._
 
 _These instructions are also available in [English](./README.md)._
 
@@ -11,22 +11,20 @@ _These instructions are also available in [English](./README.md)._
 
 ## Propósito
 
-Este repositorio es la **plantilla de inicio** para los proyectos transversales. Trabajarás con escenarios de empresas reales (Brasaland, TrackFlow, Nexova) construyendo entregables que se corresponden con los hitos del curso (Web, Programación, Backend, Telemetría, RAG, Agentes, Workflows, Tiempo real).
+Este repositorio organiza el proyecto académico de **TrackFlow** y sus entregables de ingeniería de IA.
 
-- Crea una plantilla a partir de este repositorio.
-- Reemplaza el `CONTEXT.md` placeholder por el contexto de tu empresa asignada.
-- Usa `skills/` y los `README.md` por carpeta como guía de trabajo.
+- Consulta `BRIEFING.md` para el briefing oficial de la empresa.
+- Usa `CONTEXT.md` como resumen subordinado al briefing y `company-choice.md` para la decisión del Hito 0.
+- Usa los README de carpeta como guía; no supongas que una aplicación está implementada solo porque su ruta esté documentada.
 
 ---
 
 ## Cómo empezar
 
-1. **Usa este repositorio como plantilla** y crea tu propio repo de proyecto.
-2. **Clona** tu repositorio (o ábrelo en Codespaces).
-3. **Reemplaza** `CONTEXT.md` con el contexto completo de tu empresa asignada.
-4. **Lee esta guía de carpetas** y abre el `README.md` de la carpeta en la que estés trabajando.
-5. **Empieza a implementar** en la carpeta correcta — no tires todo en la raíz.
-6. **Documenta** lo que añadas: cada app, servicio, agente o pipeline nuevo lleva subcarpeta + README.
+1. Lee `BRIEFING.md` y `CONTEXT.md`.
+2. Abre el README de la carpeta relacionada con tu tarea.
+3. Implementa solo lo solicitado en la ruta correspondiente; no crees aplicaciones para hitos documentales.
+4. Documenta el estado real y valida los cambios antes de publicarlos.
 
 ---
 
@@ -51,10 +49,11 @@ Estás construyendo **una sola empresa** a lo largo de muchos hitos y proyectos.
 
 ## Estado actual de la plantilla
 
-> 💡 Actualmente el repositorio ofrece solo una **estructura base de carpetas y documentación**. Todavía no incluye aplicaciones ejecutables ni scripts globales en la raíz.
+> 💡 Este repositorio contiene el contexto de TrackFlow y documentación base. Las rutas de UI y servicios están reservadas; no se deben describir como aplicaciones ejecutables hasta que exista código verificado.
 >
-> - `CONTEXT.md` es un placeholder y debe sustituirse por el contexto de la empresa asignada.
-> - No existe todavía un `AGENTS.md` en la raíz.
+> - `BRIEFING.md` conserva el briefing oficial; `CONTEXT.md` resume ese dominio.
+> - `company-choice.md`, `AGENTS.md`, `memory-bank/` y `.agents/` documentan los hitos académicos.
+> - `uis/website`, `uis/backoffice` y `services/` no contienen aplicaciones ni servicios implementados en este estado.
 > - Existe metadata del paquete compartido en `packages/shared/package.json` (`@repo/shared-types`), pero aún no hay runner de workspace en raíz.
 
 ---
@@ -67,7 +66,9 @@ Lee el `README.md` enlazado dentro de cada carpeta antes de empezar a programar 
 
 | Ruta                         | Propósito                                                            | Qué haces aquí                                                                                               |
 | ---------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| [`CONTEXT.md`](./CONTEXT.md) | Fuente única de verdad de tu empresa (Brasaland, TrackFlow o Nexova) | **Primer paso:** copia aquí el briefing de tu empresa para que apps, agentes y prompts usen el mismo dominio |
+| [`BRIEFING.md`](./BRIEFING.md) | Briefing oficial de TrackFlow | Fuente primaria para hechos de negocio |
+| [`CONTEXT.md`](./CONTEXT.md) | Resumen del dominio TrackFlow | Mantener alineado con `BRIEFING.md` |
+| [`company-choice.md`](./company-choice.md) | Elección de TrackFlow | Evidencia del Hito 0 |
 | `docker-compose.yml`         | Orquestación local de todo el stack                                  | Mantener en la raíz del repo — conecta `services/`, bases de datos y otros contenedores desde un solo lugar  |
 | `README.md` / `README.es.md` | Esta guía                                                            | Orientación — estás aquí                                                                                     |
 
