@@ -30,4 +30,4 @@ El briefing oficial identifica a **Thomas Harry** como fundador y CEO en la intr
 ## Fuente
 
 - [BRIEFING.md](./BRIEFING.md), copia de trabajo del briefing oficial en español.
-- [Fuente oficial de 4Geeks Academy](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/c75f359932b91b71b94c7540ef6576ba9d93c061/content/contexts/00-general-contexts/trackflow-BRIEFING.es.md).
+- [Fuente oficial de 4Geeks Academy](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/contexts/00-general-contexts/trackflow-BRIEFING.es.md).

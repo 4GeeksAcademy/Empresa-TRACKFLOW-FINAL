@@ -2,7 +2,7 @@
 
 ## Estado actual
 
-La rama de trabajo del hito de ingeniería es `feature/agent-memory-bank`, basada en `main` (`be8e240`). Esta tarea actualiza documentación de los dos hitos; no añade ni modifica código de aplicaciones.
+La rama de trabajo del hito de ingeniería es `feature/agent-memory-bank`, basada en `main` (`be8e240`). El [PR #1](https://github.com/4GeeksAcademy/Empresa-TRACKFLOW-FINAL/pull/1) está abierto hacia `main` y espera revisión; todavía no está fusionado. Esta tarea actualiza documentación de los dos hitos; no añade ni modifica código de aplicaciones.
 
 ### Hito 0 — Elige tu empresa
 
@@ -22,3 +22,10 @@ La rama de trabajo del hito de ingeniería es `feature/agent-memory-bank`, basad
 ## Verificación y entrega
 
 Mantener este archivo al día con cambios comprobados. El estado de la rama y la revisión se comunica mediante el Pull Request hacia `main`; no se considera fusionado hasta que el responsable lo autorice.
+
+## Próximos pasos
+
+1. Esperar la revisión y aprobación del Pull Request antes de cualquier merge.
+2. Tras la aprobación, fusionar solo con autorización explícita y actualizar el estado de `main`.
+3. Entregar en la plataforma de 4Geeks los enlaces del repositorio y del Pull Request.
+4. Solicitar aclaración a 4Geeks sobre la discrepancia del nombre del CEO antes de cambiarla en la documentación.

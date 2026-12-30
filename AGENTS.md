@@ -22,6 +22,20 @@ Lee estos archivos en orden:
 - No añadas dependencias, secretos, `.env`, artefactos generados ni cambios ajenos a la tarea.
 - No hagas push directo a `main`, no reescribas historia publicada y no uses push forzado.
 
+## Rutas protegidas
+
+No modifiques estas rutas sin confirmación explícita del desarrollador:
+
+- `BRIEFING.md`, fuente oficial del dominio.
+- `company-choice.md`, decisión académica de empresa.
+- `CONTEXT.md`, resumen de dominio compartido.
+- `.devcontainer/`, configuración del entorno.
+- `uis/website/`, `uis/backoffice/` y `services/`, código de aplicaciones y servicios.
+- `agents/`, `skills/`, `mcps/` y `workflows/`, código del producto.
+- `packages/` y `scripts/`, dependencias y lógica compartida del proyecto.
+
+Esta protección no impide corregir documentación fuera de esas rutas ni actualizar el banco de memoria según el estado verificado.
+
 ## Antes de cada commit
 
 Sigue estos pasos, en orden, y comprueba cada resultado:
