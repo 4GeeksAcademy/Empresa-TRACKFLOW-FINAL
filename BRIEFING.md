@@ -1,7 +1,9 @@
-# Briefing
+# Bienvenido a TrackFlow
 
-Bienvenido a TrackFlow
-Ingeniería de IA · 4Geeks Academy — Briefing de la Empresa
+## AI Engineering · 4Geeks Academy — Briefing de la Empresa
+
+Fuente oficial: [4Geeks Academy](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/c75f359932b91b71b94c7540ef6576ba9d93c061/content/contexts/00-general-contexts/trackflow-BRIEFING.es.md).
+
 TrackFlow es una empresa de entrega de última milla y gestión de almacenes fundada en 2009 en Los Ángeles, Estados Unidos. Opera en dos mercados — Estados Unidos y España — con almacenes en Los Ángeles y Zaragoza. La empresa cuenta con aproximadamente 130 empleados y genera alrededor de 9 millones de euros de facturación anual.
 
 TrackFlow existe porque las marcas de e-commerce son buenas fabricando y vendiendo productos, pero no llevándolos hasta la puerta del cliente. TrackFlow lo hace por ellas: almacena su inventario, prepara y empaqueta los pedidos, los envía a través de una red de transportistas y gestiona las devoluciones cuando los productos vuelven. Para las marcas que trabajan con TrackFlow, toda la operación logística — desde que se hace un pedido hasta que se entrega o se devuelve — es un problema que resuelve TrackFlow.
@@ -72,7 +74,7 @@ Los gestores de cuentas siguen sus cuentas en hojas de cálculo personales y cad
 
 Lo que necesitan: Una integración con un CRM con perfiles de cliente unificados, informes PDF para clientes generados automáticamente por un agente, un dashboard de salud de clientes con puntuación de riesgo de renovación, alertas de renovación a 90 y 30 días, y un agente comercial que sugiera servicios relevantes a los prospectos.
 
-🧑 🤝 🧑 Personajes
+### 🧑‍🤝‍🧑 Personas
 Responsable: Rafael Sanz (equipo de 3 personas en Zaragoza)
 
 La contratación y la incorporación del equipo corporativo se gestionan por correo, con un PDF de bienvenida distinto en cada país. Cada responsable explica a su manera cómo opera la empresa, y nadie comprueba si la nueva persona entiende de verdad los procesos de almacén, transportistas y devoluciones sobre los que funciona el negocio. Los accesos a los sistemas internos tardan días porque dependen de que alguien se acuerde de pedirlos. Las consultas del personal sobre vacaciones, políticas y beneficios llegan por correo y por chat, y se responden de forma distinta según quién conteste. No hay indicadores de Personas — plantilla, rotación, tiempo de contratación — por país, y el equipo gestiona dos marcos laborales muy distintos (Estados Unidos y España) sin ningún sistema.
