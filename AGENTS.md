@@ -49,7 +49,7 @@ Sigue estos pasos, en orden, y comprueba cada resultado:
 
 ## Push, Pull Requests y merge
 
-Trabaja en una rama de tarea, nunca directamente en `main`. Publica la rama y abre un Pull Request hacia `main` solo con autorización explícita. Describe alcance, comprobaciones y enlace a `AGENTS.md`. No fusiones el PR sin autorización explícita del responsable; informa del estado y espera.
+Trabaja en una rama de tarea, nunca directamente en `main`. Publica la rama y abre un Pull Request hacia `main` solo con autorización explícita. Describe alcance, comprobaciones y enlace a `AGENTS.md`. Fusiona solo cuando el PR esté aprobado, los checks requeridos hayan pasado y el responsable autorice explícitamente; si falta cualquiera de esas condiciones, informa del estado y espera.
 
 ## Cuándo detenerse
 
